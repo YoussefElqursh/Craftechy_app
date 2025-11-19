@@ -1,16 +1,28 @@
-# craftechy_app
+Craftechy is a next-generation mobile platform built to simplify how users explore careers, connect with companies, and access professional services. Whether you're looking for a job, checking company projects, or submitting an application, Craftechy delivers a fast, user-friendly, and reliable experience.
 
-A new Flutter project.
+⭐ Key Features
 
-## Getting Started
+Browse Jobs Easily
+Explore open positions with clear details, requirements, and benefits.
 
-This project is a starting point for a Flutter application.
+Apply in Seconds
+Submit applications directly inside the app with a smooth and intuitive workflow.
 
-A few resources to get you started if this is your first Flutter project:
+Track Company Projects
+Discover completed and ongoing projects to learn more about the company’s work quality and capabilities.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Modern User Interface
+A clean, elegant UI optimized for speed, productivity, and user comfort.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Education & Services Section
+Access company services, training programs, and skill-enhancing opportunities.
+
+Smart Contact Options
+Contact the company through email, phone, or integrated forms with a single tap.
+
+Secure & Optimized Performance
+Built with high-quality code standards to ensure stability across all devices.
+
+🎯 Why Craftechy?
+
+Because we believe in making everything simpler—jobs, services, and communication. Craftechy is built for people who want efficiency, clarity, and speed in a modern mobile experience.
