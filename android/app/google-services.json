@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584222432697",
+    "project_id": "craftechy-company",
+    "storage_bucket": "craftechy-company.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584222432697:android:e0690ea6a41aec51c46a68",
+        "android_client_info": {
+          "package_name": "com.Craftechy.craftechy_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABA5MQQ_2sHI2eXfCcfBvnLylDv2BwCIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
